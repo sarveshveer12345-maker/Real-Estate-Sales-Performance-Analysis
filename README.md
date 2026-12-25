@@ -120,7 +120,7 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 | Total Site Visits | 620 |
 | Total Bookings | 105 |
 | Confirmed Bookings | 90 |
-| Lead-to-Booking Conversion | 9.00% |
+| Lead-to-Confirmed-Booking Ratio | 9.00% |
 
 **Visualisations**
 
@@ -328,22 +328,15 @@ Data quality validation was considered throughout the analysis. Identified limit
 
 ## Repository Structure
 
-
-    Real-Estate-Sales-Performance-Analysis/
-    │
-    ├── README.md
-    │
-    ├── Data/
-    │   └── Real_Estate_Sales_Data_Source.xlsx
-    │
-    ├── Tableau/
-    │   └── Real_Estate_Sales_Market_Performance_Analysis.twbx
-    │
-    └── Dashboard_Previews/
-        ├── Inventory_Project_Analysis_Dashboard.png
-        ├── Payment_Collection_Analysis_Dashboard.png
-        ├── Sales_Performance_Analysis_Dashboard.png
-        └── Real_Estate_Sales_Data_Source_Preview.png
+Real-Estate-Sales-Performance-Analysis/
+│
+├── README.md
+├── Real_Estate_Sales_Data_Source.xlsx
+├── Real_Estate_Sales_Market_Performance_Analysis.twbx
+├── Inventory_Project_Analysis_Dashboard.png
+├── Payment_Collection_Analysis_Dashboard.png
+├── Sales_Performance_Analysis_Dashboard.png
+└── Real_Estate_Sales_Data_Source_Preview.png
 
 ---
 
