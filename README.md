@@ -140,6 +140,8 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 
 ![Sales Performance Analysis Dashboard](Sales_Performance_Analysis_Dashboard.png)
 
+---
+
 ### 2. Inventory & Project Analysis Dashboard
 
 **Objective:** Evaluate inventory availability, apartment configuration and project-wise unit distribution.
@@ -168,6 +170,8 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 - Project-level inventory availability comparison.
 
 ![Inventory & Project Analysis Dashboard](Inventory_Project_Analysis_Dashboard.png)
+
+---
 
 ### 3. Payment & Collection Analysis Dashboard
 
