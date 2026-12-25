@@ -321,6 +321,25 @@ Data quality validation was considered throughout the analysis. Identified limit
 6. Review the Excel data-source workbook to understand the six-table data structure.
 
 ---
+Repository Structure
+
+```text
+Real-Estate-Sales-Performance-Analysis/
+│
+├── README.md
+│
+├── Data/
+│   └── Real_Estate_Sales_Data_Source.xlsx
+│
+├── Tableau/
+│   └── Real_Estate_Sales_Performance_Analysis.twbx
+│
+└── Dashboard_Previews/
+    ├── Inventory_Project_Analysis_Dashboard.png
+    ├── Payment_Collection_Analysis_Dashboard.png
+    ├── Sales_Performance_Analysis_Dashboard.png
+    └── Real_Estate_Sales_Data_Source_Preview.png
+---
 
 ## Conclusion
 
