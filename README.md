@@ -322,23 +322,24 @@ Data quality validation was considered throughout the analysis. Identified limit
 
 ---
 
-Repository Structure
+## Repository Structure
 
-Real-Estate-Sales-Performance-Analysis/
-│
-├── README.md
-│
-├── Data/
-│   └── Real_Estate_Sales_Data_Source.xlsx
-│
-├── Tableau/
-│   └── Real_Estate_Sales_Performance_Analysis.twbx
-│
-└── Dashboard_Previews/
-    ├── Inventory_Project_Analysis_Dashboard.png
-    ├── Payment_Collection_Analysis_Dashboard.png
-    ├── Sales_Performance_Analysis_Dashboard.png
-    └── Real_Estate_Sales_Data_Source_Preview.png
+
+    Real-Estate-Sales-Performance-Analysis/
+    │
+    ├── README.md
+    │
+    ├── Data/
+    │   └── Real_Estate_Sales_Data_Source.xlsx
+    │
+    ├── Tableau/
+    │   └── Real_Estate_Sales_Performance_Analysis.twbx
+    │
+    └── Dashboard_Previews/
+        ├── Inventory_Project_Analysis_Dashboard.png
+        ├── Payment_Collection_Analysis_Dashboard.png
+        ├── Sales_Performance_Analysis_Dashboard.png
+        └── Real_Estate_Sales_Data_Source_Preview.png
 
 ---
 
