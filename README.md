@@ -5,7 +5,7 @@ An interactive Business Intelligence project developed using Tableau to analyse 
 
 The project transforms structured operational data into interactive dashboards and business insights to support sales performance monitoring, inventory analysis and financial reporting.
 
-![Sales Performance Analysis Dashboard](Dashboard_Previews/Sales_Performance_Analysis_Dashboard.png)
+![Real Estate Sales Data Source Preview](Dashboard_Previews/Real_Estate_Sales_Data_Source_Preview.png) 
 
 ---
 
