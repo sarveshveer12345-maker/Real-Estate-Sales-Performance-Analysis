@@ -5,7 +5,7 @@ An interactive Business Intelligence project developed using Tableau to analyse 
 
 The project transforms structured operational data into interactive dashboards and business insights to support sales performance monitoring, inventory analysis and financial reporting.
 
-![Real Estate Sales Data Source Preview](Dashboard_Previews/Real_Estate_Sales_Data_Source_Preview.png) 
+![Real Estate Sales Data Source Preview](Real_Estate_Sales_Data_Source_Preview.png)
 
 ---
 
@@ -138,7 +138,7 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 - Monthly confirmed booking activity.
 - Lead-to-booking reporting ratio.
 
-![Sales Performance Analysis Dashboard](Dashboard_Previews/Sales_Performance_Analysis_Dashboard.png)
+![Sales Performance Analysis Dashboard](Sales_Performance_Analysis_Dashboard.png)
 
 ### 2. Inventory & Project Analysis Dashboard
 
@@ -167,7 +167,7 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 - Average apartment size by configuration.
 - Project-level inventory availability comparison.
 
-![Inventory & Project Analysis Dashboard](Dashboard_Previews/Inventory_Project_Analysis_Dashboard.png)
+![Inventory & Project Analysis Dashboard](Inventory_Project_Analysis_Dashboard.png)
 
 ### 3. Payment & Collection Analysis Dashboard
 
@@ -199,7 +199,7 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 - Gross collection rate comparison.
 - Project-wise and monthly refund analysis.
 
-![Payment & Collection Analysis Dashboard](Dashboard_Previews/Payment_Collection_Analysis_Dashboard.png)
+![Payment & Collection Analysis Dashboard](Payment_Collection_Analysis_Dashboard.png)
 
 ---
 
