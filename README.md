@@ -317,7 +317,7 @@ Data quality validation was considered throughout the analysis. Identified limit
 
 ## How to Explore the Project
 
-1. Download `Real_Estate_Sales_Performance_Analysis.twbx`.
+1. Download `Real_Estate_Sales_Market_Performance_Analysis.twbx`.
 2. Open the packaged workbook using Tableau Desktop.
 3. Explore the three dashboards: Sales Performance, Inventory & Project Analysis, and Payment & Collection Analysis.
 4. Use the Project Name filters to compare individual projects.
