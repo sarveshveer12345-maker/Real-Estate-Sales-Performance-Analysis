@@ -38,7 +38,7 @@ The project aims to identify performance trends, compare project-level results, 
 | File | Description |
 |---|---|
 | `Real_Estate_Sales_Data_Source.xlsx` | Excel workbook containing six structured source tables |
-| `Real_Estate_Sales_Performance_Analysis.twbx` | Packaged Tableau workbook containing three interactive dashboards and supporting worksheets |
+| `Real_Estate_Sales_Market_Performance_Analysis.twbx` | Packaged Tableau workbook containing three interactive dashboards and supporting worksheets |
 | `Inventory_Project_Analysis_Dashboard.png` | Inventory and project analysis dashboard preview |
 | `Payment_Collection_Analysis_Dashboard.png` | Payment and collection analysis dashboard preview |
 | `Sales_Performance_Analysis_Dashboard.png` | Sales performance analysis dashboard preview |
@@ -337,7 +337,7 @@ Data quality validation was considered throughout the analysis. Identified limit
     │   └── Real_Estate_Sales_Data_Source.xlsx
     │
     ├── Tableau/
-    │   └── Real_Estate_Sales_Performance_Analysis.twbx
+    │   └── Real_Estate_Sales_Market_Performance_Analysis.twbx
     │
     └── Dashboard_Previews/
         ├── Inventory_Project_Analysis_Dashboard.png
