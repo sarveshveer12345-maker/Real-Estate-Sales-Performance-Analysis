@@ -160,9 +160,9 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 **Visualisations**
 
 - Inventory Availability by Project
-- Unit Mix by Configuration
 - Average Unit Size by Configuration
-- Project-wise Inventory Availability
+- Unit Mix by Configuration
+- Overall Inventory Status
 
 **Business Analysis**
 
