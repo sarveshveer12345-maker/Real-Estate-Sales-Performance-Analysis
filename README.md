@@ -53,7 +53,7 @@ The project aims to identify performance trends, compare project-level results, 
 - **Tableau Calculated Fields:** KPI development and business metric calculations.
 - **Tableau Relationships:** Connecting multiple logical tables.
 - **Dashboard Filters:** Interactive project-level analysis.
-- **Dashboard Actions:** Chart-to-chart filtering and cross-dashboard exploration.
+- **Dashboard Actions:** Chart-to-chart filtering and interactive dashboard exploration.
 - **Data Quality Checks:** Identifying inconsistencies and reporting limitations.
 
 ---
@@ -122,7 +122,7 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 | Total Site Visits | 620 |
 | Total Bookings | 105 |
 | Confirmed Bookings | 90 |
-| Lead-to-Confirmed-Booking Ratio | 9.00% |
+| Lead-to-Confirmed-Booking Reporting Ratio | 9.00% |
 
 **Visualisations**
 
@@ -138,7 +138,7 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 - Project-level booking performance comparison.
 - Confirmed and cancelled booking distribution.
 - Monthly confirmed booking activity.
-- Lead-to-booking reporting ratio.
+- Lead-to-confirmed-booking reporting ratio. 
 
 ![Sales Performance Analysis Dashboard](Sales_Performance_Analysis_Dashboard.png)
 
