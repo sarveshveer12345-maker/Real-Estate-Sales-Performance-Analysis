@@ -312,7 +312,7 @@ Data quality validation was considered throughout the analysis. Identified limit
 
 ### Lead Attribution
 
-- Lead-to-booking conversion is a project-level reporting ratio.
+- Lead-to-confirmed-booking performance is expressed as a project-level reporting ratio.
 - Due to the 83 lead-project mismatches, it should not be interpreted as verified individual customer conversion attribution.
 
 **Data Disclaimer:** All operational project, customer, inventory, booking and payment records are simulated for educational and portfolio purposes. Project names and Bengaluru locality references are used for analytical demonstration and do not represent verified transactions of actual developers.
