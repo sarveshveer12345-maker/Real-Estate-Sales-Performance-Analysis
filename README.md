@@ -84,6 +84,8 @@ The analysis uses six related tables containing simulated operational records fo
 | Cancelled Bookings | 15 |
 | Payment Transactions | 288 |
 
+**Reporting Period:** Lead, site-visit and booking activity covers 2025. Payment records extend from 25 February 2025 to 22 May 2026, while refund records are dated between 15 May and 15 December 2025.
+
 ### Projects Analysed
 
 1. Greenview Heights – Hoskote
@@ -219,7 +221,7 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 
 ### Project-wise Performance
 
-| Project | Confirmed Bookings | Lead-to-Booking Ratio | Gross Collection Rate |
+| Project | Confirmed Bookings | Lead-to-Confirmed-Booking Reporting Ratio | Gross Collection Rate |
 |---|---:|---:|---:|
 | Oakwood Enclave | 25 | 13.37% | 51.15% |
 | Greenview Heights | 13 | 6.05% | 33.35% |
