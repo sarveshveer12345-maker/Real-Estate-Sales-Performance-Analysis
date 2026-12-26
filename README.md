@@ -23,7 +23,9 @@ The project transforms structured operational data into interactive dashboards a
 
 **Dataset:** 6 Related Tables
 
-**Reporting Period:** 2025 operational activity, with subsequent simulated payment transactions included where applicable.
+**Reporting Period:** Lead, site-visit and booking activity: 2025. Payment transactions: 25 February 2025 to 22 May 2026. Refund transactions: 15 May to 15 December 2025.
+
+---
 
 ### Business Objective
 
