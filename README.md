@@ -223,9 +223,9 @@ The project contains three interactive Tableau dashboards designed to evaluate d
 |---|---:|---:|---:|
 | Oakwood Enclave | 25 | 13.37% | 51.15% |
 | Greenview Heights | 13 | 6.05% | 33.35% |
-| Lakefront Residency | 16 | — | 45.23% |
-| Sunrise Meadows | 15 | — | 43.12% |
-| Maple Square | 21 | — | 39.39% |
+| Lakefront Residency | 16 | 8.84% | 45.23% |
+| Sunrise Meadows | 15 | 6.98% | 43.12% |
+| Maple Square | 21 | 10.40% | 39.39% |
 
 - Oakwood Enclave recorded the highest confirmed bookings and strongest lead-to-booking reporting ratio.
 - Greenview Heights recorded the lowest lead-to-booking reporting ratio and gross collection rate.
